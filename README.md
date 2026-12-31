@@ -155,7 +155,7 @@ three random starts of LiteCariesNet gave 0.894, 0.890 and 0.888 on the developm
 
 ## License
 
-Copyright (C) 2026 Istiak Ahmed
+Copyright (C) 2026 Md Istiak Ahamed
 
 The code and the trained weights in this repository are free software under version 3 of the GNU Affero General Public License
 (AGPL-3.0). The full text is in [LICENSE](LICENSE). You may use, change and share them. If you share a changed version, or let others

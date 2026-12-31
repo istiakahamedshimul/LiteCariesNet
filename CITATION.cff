@@ -3,8 +3,8 @@ message: "If you use this code, please cite it and the article."
 title: "LiteCariesNet: code of the study"
 type: software
 authors:
-  - family-names: "Ahmed"
-    given-names: "Istiak"
+  - family-names: "Ahamed"
+    given-names: "Md Istiak"
 repository-code: "https://github.com/istiakahamedshimul/LiteCariesNet"
 license: AGPL-3.0-only
 
