@@ -1,0 +1,170 @@
+{
+ "phone": {
+  "name": "Infinix Note 30 Pro",
+  "maker": "INFINIX",
+  "model": "Infinix X678B",
+  "chip": "Mediatek MT6789",
+  "cores": [
+   "6 x 2.00 GHz",
+   "2 x 2.20 GHz"
+  ],
+  "android": "14",
+  "memory_gb": 8.1,
+  "memory_sold_as_gb": 8,
+  "airplane_mode": true,
+  "test_program": "Google TensorFlow Lite benchmark_model, file date Fri, 07 Feb 2025 07:59:51 GMT, sha256 5d45116eb86e"
+ },
+ "date": "2026-12-30",
+ "result": [
+  {
+   "model": "litecariesnet",
+   "threads": 1,
+   "runs": 100,
+   "ms": 76.4,
+   "ms_slowest_5_percent": 76.877,
+   "peak_memory_mb": 47.6992,
+   "file_mb": 1.82,
+   "battery_c": 33.0
+  },
+  {
+   "model": "litecariesnet",
+   "threads": 2,
+   "runs": 100,
+   "ms": 40.0,
+   "ms_slowest_5_percent": 40.511,
+   "peak_memory_mb": 47.8398,
+   "file_mb": 1.82,
+   "battery_c": 33.0
+  },
+  {
+   "model": "litecariesnet",
+   "threads": 4,
+   "runs": 100,
+   "ms": 34.5,
+   "ms_slowest_5_percent": 36.226,
+   "peak_memory_mb": 47.7891,
+   "file_mb": 1.82,
+   "battery_c": 33.0
+  },
+  {
+   "model": "yolo11n",
+   "threads": 1,
+   "runs": 100,
+   "ms": 211.3,
+   "ms_slowest_5_percent": 212.415,
+   "peak_memory_mb": 77.457,
+   "file_mb": 10.51,
+   "battery_c": 33.0
+  },
+  {
+   "model": "yolo11n",
+   "threads": 4,
+   "runs": 100,
+   "ms": 103.1,
+   "ms_slowest_5_percent": 107.651,
+   "peak_memory_mb": 77.4141,
+   "file_mb": 10.51,
+   "battery_c": 33.0
+  },
+  {
+   "model": "yolov8n",
+   "threads": 1,
+   "runs": 100,
+   "ms": 242.7,
+   "ms_slowest_5_percent": 244.276,
+   "peak_memory_mb": 78.7266,
+   "file_mb": 12.14,
+   "battery_c": 33.0
+  },
+  {
+   "model": "yolov8n",
+   "threads": 4,
+   "runs": 100,
+   "ms": 113.7,
+   "ms_slowest_5_percent": 117.434,
+   "peak_memory_mb": 78.582,
+   "file_mb": 12.14,
+   "battery_c": 33.0
+  },
+  {
+   "model": "yolo26n",
+   "threads": 1,
+   "runs": 100,
+   "ms": 183.9,
+   "ms_slowest_5_percent": 185.014,
+   "peak_memory_mb": 75.7773,
+   "file_mb": 9.72,
+   "battery_c": 33.0
+  },
+  {
+   "model": "yolo26n",
+   "threads": 4,
+   "runs": 100,
+   "ms": 88.8,
+   "ms_slowest_5_percent": 97.142,
+   "peak_memory_mb": 75.5,
+   "file_mb": 9.72,
+   "battery_c": 33.0
+  },
+  {
+   "model": "yolo12n",
+   "threads": 1,
+   "runs": 100,
+   "ms": 250.1,
+   "ms_slowest_5_percent": 254.799,
+   "peak_memory_mb": 78.3047,
+   "file_mb": 10.54,
+   "battery_c": 33.0
+  },
+  {
+   "model": "yolo12n",
+   "threads": 4,
+   "runs": 100,
+   "ms": 122.9,
+   "ms_slowest_5_percent": 125.691,
+   "peak_memory_mb": 78.0117,
+   "file_mb": 10.54,
+   "battery_c": 33.0
+  },
+  {
+   "model": "ssdlite",
+   "threads": 1,
+   "runs": 100,
+   "ms": 120.6,
+   "ms_slowest_5_percent": 121.626,
+   "peak_memory_mb": 71.0742,
+   "file_mb": 9.03,
+   "battery_c": 33.0
+  },
+  {
+   "model": "ssdlite",
+   "threads": 4,
+   "runs": 100,
+   "ms": 73.1,
+   "ms_slowest_5_percent": 75.815,
+   "peak_memory_mb": 71.1602,
+   "file_mb": 9.03,
+   "battery_c": 33.0
+  },
+  {
+   "model": "yolov8s",
+   "threads": 1,
+   "runs": 100,
+   "ms": 768.6,
+   "ms_slowest_5_percent": 771.468,
+   "peak_memory_mb": 158.914,
+   "file_mb": 44.62,
+   "battery_c": 33.0
+  },
+  {
+   "model": "yolov8s",
+   "threads": 4,
+   "runs": 100,
+   "ms": 371.7,
+   "ms_slowest_5_percent": 382.306,
+   "peak_memory_mb": 159.008,
+   "file_mb": 44.62,
+   "battery_c": 34.0
+  }
+ ]
+}

@@ -1,0 +1,170 @@
+{
+ "phone": {
+  "name": "Samsung Galaxy A50",
+  "maker": "samsung",
+  "model": "SM-A505F",
+  "chip": "universal9610",
+  "cores": [
+   "4 x 1.74 GHz",
+   "4 x 2.31 GHz"
+  ],
+  "android": "11",
+  "memory_gb": 3.8,
+  "memory_sold_as_gb": 4,
+  "airplane_mode": true,
+  "test_program": "Google TensorFlow Lite benchmark_model, file date Fri, 07 Feb 2025 07:59:51 GMT, sha256 5d45116eb86e"
+ },
+ "date": "2026-12-30",
+ "result": [
+  {
+   "model": "litecariesnet",
+   "threads": 1,
+   "runs": 100,
+   "ms": 212.4,
+   "ms_slowest_5_percent": 240.238,
+   "peak_memory_mb": 42.5547,
+   "file_mb": 1.82,
+   "battery_c": 31.0
+  },
+  {
+   "model": "litecariesnet",
+   "threads": 2,
+   "runs": 100,
+   "ms": 114.4,
+   "ms_slowest_5_percent": 117.831,
+   "peak_memory_mb": 42.5469,
+   "file_mb": 1.82,
+   "battery_c": 31.1
+  },
+  {
+   "model": "litecariesnet",
+   "threads": 4,
+   "runs": 100,
+   "ms": 67.4,
+   "ms_slowest_5_percent": 73.541,
+   "peak_memory_mb": 42.5508,
+   "file_mb": 1.82,
+   "battery_c": 31.1
+  },
+  {
+   "model": "yolo11n",
+   "threads": 1,
+   "runs": 100,
+   "ms": 534.9,
+   "ms_slowest_5_percent": 566.415,
+   "peak_memory_mb": 72.3242,
+   "file_mb": 10.51,
+   "battery_c": 31.2
+  },
+  {
+   "model": "yolo11n",
+   "threads": 4,
+   "runs": 100,
+   "ms": 200.9,
+   "ms_slowest_5_percent": 251.328,
+   "peak_memory_mb": 72.0703,
+   "file_mb": 10.51,
+   "battery_c": 31.4
+  },
+  {
+   "model": "yolov8n",
+   "threads": 1,
+   "runs": 100,
+   "ms": 613.2,
+   "ms_slowest_5_percent": 616.625,
+   "peak_memory_mb": 73.6562,
+   "file_mb": 12.14,
+   "battery_c": 31.5
+  },
+  {
+   "model": "yolov8n",
+   "threads": 4,
+   "runs": 100,
+   "ms": 226.3,
+   "ms_slowest_5_percent": 239.771,
+   "peak_memory_mb": 73.3828,
+   "file_mb": 12.14,
+   "battery_c": 31.6
+  },
+  {
+   "model": "yolo26n",
+   "threads": 1,
+   "runs": 100,
+   "ms": 451.1,
+   "ms_slowest_5_percent": 453.028,
+   "peak_memory_mb": 70.457,
+   "file_mb": 9.72,
+   "battery_c": 31.8
+  },
+  {
+   "model": "yolo26n",
+   "threads": 4,
+   "runs": 100,
+   "ms": 164.3,
+   "ms_slowest_5_percent": 171.171,
+   "peak_memory_mb": 69.9414,
+   "file_mb": 9.72,
+   "battery_c": 31.9
+  },
+  {
+   "model": "yolo12n",
+   "threads": 1,
+   "runs": 100,
+   "ms": 631.5,
+   "ms_slowest_5_percent": 727.141,
+   "peak_memory_mb": 73.2344,
+   "file_mb": 10.54,
+   "battery_c": 32.1
+  },
+  {
+   "model": "yolo12n",
+   "threads": 4,
+   "runs": 100,
+   "ms": 232.2,
+   "ms_slowest_5_percent": 243.479,
+   "peak_memory_mb": 72.7773,
+   "file_mb": 10.54,
+   "battery_c": 32.2
+  },
+  {
+   "model": "ssdlite",
+   "threads": 1,
+   "runs": 100,
+   "ms": 312.8,
+   "ms_slowest_5_percent": 317.009,
+   "peak_memory_mb": 65.9297,
+   "file_mb": 9.03,
+   "battery_c": 32.3
+  },
+  {
+   "model": "ssdlite",
+   "threads": 4,
+   "runs": 100,
+   "ms": 129.1,
+   "ms_slowest_5_percent": 133.175,
+   "peak_memory_mb": 65.8867,
+   "file_mb": 9.03,
+   "battery_c": 32.5
+  },
+  {
+   "model": "yolov8s",
+   "threads": 1,
+   "runs": 70,
+   "ms": 2161.6,
+   "ms_slowest_5_percent": 2186.948,
+   "peak_memory_mb": 154.156,
+   "file_mb": 44.62,
+   "battery_c": 32.9
+  },
+  {
+   "model": "yolov8s",
+   "threads": 4,
+   "runs": 100,
+   "ms": 782.4,
+   "ms_slowest_5_percent": 799.87,
+   "peak_memory_mb": 153.453,
+   "file_mb": 44.62,
+   "battery_c": 33.1
+  }
+ ]
+}

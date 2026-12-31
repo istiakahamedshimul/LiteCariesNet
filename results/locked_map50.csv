@@ -1,0 +1,33 @@
+group,model,trainings,people,photographs,without_caries,map50,low,high
+"new people, phones used in training",litecariesnet,3,113,601,8,0.912,0.888,0.933
+"new people, phones used in training",yolo11n,3,113,601,8,0.908,0.878,0.933
+"new people, phones used in training",yolov8n,3,113,601,8,0.911,0.885,0.934
+"new people, phones used in training",yolo26n,3,113,601,8,0.912,0.886,0.935
+"new people, phones used in training",yolo12n,3,113,601,8,0.904,0.876,0.928
+"new people, phones used in training",ssdlite,3,113,601,8,0.799,0.765,0.83
+"new people, phones used in training",yolov8s,3,113,601,8,0.91,0.883,0.933
+"new people, phones used in training",rtdetr-l,1,113,601,8,0.875,0.842,0.906
+"new people, unseen phones",litecariesnet,3,63,411,15,0.814,0.761,0.858
+"new people, unseen phones",yolo11n,3,63,411,15,0.818,0.763,0.87
+"new people, unseen phones",yolov8n,3,63,411,15,0.805,0.752,0.854
+"new people, unseen phones",yolo26n,3,63,411,15,0.817,0.756,0.867
+"new people, unseen phones",yolo12n,3,63,411,15,0.811,0.757,0.86
+"new people, unseen phones",ssdlite,3,63,411,15,0.572,0.481,0.65
+"new people, unseen phones",yolov8s,3,63,411,15,0.803,0.746,0.851
+"new people, unseen phones",rtdetr-l,1,63,411,15,0.784,0.699,0.853
+all people,litecariesnet,3,176,1012,23,0.879,0.855,0.9
+all people,yolo11n,3,176,1012,23,0.878,0.848,0.901
+all people,yolov8n,3,176,1012,23,0.875,0.849,0.898
+all people,yolo26n,3,176,1012,23,0.88,0.85,0.903
+all people,yolo12n,3,176,1012,23,0.873,0.846,0.897
+all people,ssdlite,3,176,1012,23,0.723,0.679,0.759
+all people,yolov8s,3,176,1012,23,0.875,0.846,0.898
+all people,rtdetr-l,1,176,1012,23,0.843,0.806,0.876
+"all people, with a cheek retractor",litecariesnet,3,103,513,8,0.892,0.856,0.92
+"all people, with a cheek retractor",yolo11n,3,103,513,8,0.888,0.852,0.921
+"all people, with a cheek retractor",yolov8n,3,103,513,8,0.89,0.856,0.919
+"all people, with a cheek retractor",yolo26n,3,103,513,8,0.886,0.85,0.917
+"all people, with a cheek retractor",yolo12n,3,103,513,8,0.888,0.85,0.921
+"all people, with a cheek retractor",ssdlite,3,103,513,8,0.787,0.742,0.826
+"all people, with a cheek retractor",yolov8s,3,103,513,8,0.886,0.85,0.916
+"all people, with a cheek retractor",rtdetr-l,1,103,513,8,0.857,0.813,0.899

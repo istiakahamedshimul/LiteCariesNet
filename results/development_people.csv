@@ -1,0 +1,9 @@
+model,start,people,without_caries,auc,found_with_low_cutoff,wrongly_referred_with_low_cutoff,caries: see a dentist,caries: not sure,caries: no visible caries,no caries: see a dentist,no caries: not sure,no caries: no visible caries
+litecariesnet,1,471,28,0.928,420,12,376,44,23,6,6,16
+litecariesnet,2,471,28,0.926,420,13,382,38,23,5,8,15
+yolo11n,1,471,28,0.924,417,10,377,40,26,8,2,18
+yolo11n,2,471,28,0.926,421,11,378,43,22,8,3,17
+yolov8n,1,471,28,0.938,417,12,373,44,26,8,4,16
+yolov8n,2,471,28,0.927,419,11,373,46,24,6,5,17
+yolo26n,1,471,28,0.926,417,13,377,40,26,7,6,15
+yolo26n,2,471,28,0.922,417,11,374,43,26,7,4,17

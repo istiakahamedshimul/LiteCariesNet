@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this code, please cite it and the article."
+title: "LiteCariesNet: code of the study"
+type: software
+authors:
+  - family-names: "Ahmed"
+    given-names: "Istiak"
+repository-code: "https://github.com/istiakahamedshimul/LiteCariesNet"
+license: AGPL-3.0-only
+
+# When the article is published, fill in these lines and remove the # signs in front of them.
+# preferred-citation:
+#   type: article
+#   title: "title of the article"
+#   authors:
+#     - name: "authors in the order of the article, one line each"
+#   journal: "name of the journal"
+#   year: 2027
+#   doi: "10.xxxx/xxxxx"

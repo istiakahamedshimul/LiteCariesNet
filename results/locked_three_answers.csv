@@ -1,0 +1,45 @@
+group,model,start,caries: see a dentist,caries: not sure,caries: no visible caries,no caries: see a dentist,no caries: not sure,no caries: no visible caries
+all people,litecariesnet,0,136,11,6,3,4,16
+all people,litecariesnet,1,135,12,6,5,2,16
+all people,litecariesnet,2,133,15,5,2,6,15
+all people,yolo11n,0,138,10,5,4,4,15
+all people,yolo11n,1,138,9,6,4,2,17
+all people,yolo11n,2,139,9,5,4,3,16
+all people,yolov8n,0,138,11,4,2,7,14
+all people,yolov8n,1,136,13,4,3,4,16
+all people,yolov8n,2,134,15,4,2,8,13
+all people,yolo26n,0,140,8,5,5,2,16
+all people,yolo26n,1,140,9,4,5,3,15
+all people,yolo26n,2,138,10,5,4,3,16
+all people,yolo12n,0,140,8,5,5,4,14
+all people,yolo12n,1,140,8,5,4,4,15
+all people,yolo12n,2,138,11,4,3,4,16
+all people,ssdlite,0,122,19,12,3,5,15
+all people,ssdlite,1,123,18,12,4,3,16
+all people,ssdlite,2,118,25,10,3,6,14
+all people,yolov8s,0,134,14,5,5,1,17
+all people,yolov8s,1,136,12,5,3,4,16
+all people,yolov8s,2,136,12,5,4,5,14
+all people,rtdetr-l,0,137,13,3,4,2,17
+"new people, unseen phones",litecariesnet,0,43,3,2,3,2,10
+"new people, unseen phones",litecariesnet,1,43,3,2,5,0,10
+"new people, unseen phones",litecariesnet,2,44,2,2,2,3,10
+"new people, unseen phones",yolo11n,0,44,2,2,3,3,9
+"new people, unseen phones",yolo11n,1,44,2,2,4,0,11
+"new people, unseen phones",yolo11n,2,45,1,2,3,2,10
+"new people, unseen phones",yolov8n,0,43,3,2,2,5,8
+"new people, unseen phones",yolov8n,1,42,4,2,3,2,10
+"new people, unseen phones",yolov8n,2,41,5,2,2,5,8
+"new people, unseen phones",yolo26n,0,45,1,2,4,1,10
+"new people, unseen phones",yolo26n,1,45,1,2,4,2,9
+"new people, unseen phones",yolo26n,2,44,2,2,4,2,9
+"new people, unseen phones",yolo12n,0,44,2,2,4,3,8
+"new people, unseen phones",yolo12n,1,45,1,2,3,3,9
+"new people, unseen phones",yolo12n,2,44,2,2,3,2,10
+"new people, unseen phones",ssdlite,0,35,6,7,3,1,11
+"new people, unseen phones",ssdlite,1,37,4,7,3,2,10
+"new people, unseen phones",ssdlite,2,35,6,7,3,4,8
+"new people, unseen phones",yolov8s,0,42,4,2,4,0,11
+"new people, unseen phones",yolov8s,1,44,2,2,3,2,10
+"new people, unseen phones",yolov8s,2,43,3,2,3,3,9
+"new people, unseen phones",rtdetr-l,0,45,2,1,4,0,11

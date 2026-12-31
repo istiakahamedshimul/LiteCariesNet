@@ -1,0 +1,7 @@
+part,phone,people,without_caries,photographs_not_marked_with_retractor,photographs_with_retractor,boxes_not_marked_with_retractor,boxes_with_retractor
+development,Not recorded (main part),450,27,2227,2240,2442,2458
+development,Galaxy A23,25,1,204,0,224,0
+locked test,Not recorded (main part),104,8,525,513,523,522
+locked test,Galaxy A23,9,0,76,0,127,0
+locked test,Galaxy A04,27,9,181,0,116,0
+locked test,Galaxy Note20 Ultra,36,6,230,0,234,0

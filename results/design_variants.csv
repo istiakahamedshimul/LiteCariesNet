@@ -1,0 +1,16 @@
+round,steps,people,idea,partner,map50_without,map50_with,difference,low,high
+1,2500,241,large-own,large,0.898,0.898,0.0,-0.006,0.006
+1,2500,241,large-fine-own,large-fine,0.898,0.9,0.002,-0.003,0.006
+1,2500,241,yolo11n-own,yolo11n-plain,0.9,0.9,0.0,-0.007,0.007
+1,2500,241,large-fine,large,0.898,0.898,0.0,-0.005,0.006
+2,2500,241,large-attention,large,0.898,0.897,-0.001,-0.006,0.005
+2,2500,241,litecariesnet,large,0.898,0.899,0.002,-0.006,0.009
+2,2500,241,litecariesnet-own,litecariesnet,0.899,0.899,0.0,-0.004,0.004
+2,2500,241,large+distill,large,0.898,0.902,0.005,-0.0,0.01
+2,2500,241,litecariesnet+distill,litecariesnet,0.899,0.9,0.001,-0.003,0.005
+3,2500,471,litecariesnet+lookalike,litecariesnet,0.899,0.883,-0.016,-0.02,-0.01
+3,2500,471,yolo11n+lookalike,yolo11n,0.895,0.883,-0.011,-0.016,-0.007
+3,2500,471,large+lookalike,large,0.899,0.88,-0.019,-0.025,-0.012
+3,2500,471,litecariesnet+balance,litecariesnet,0.899,0.899,0.0,-0.003,0.003
+full,5000,471,large,litecariesnet,0.894,0.883,-0.011,-0.017,-0.006
+full,5000,471,litecariesnet-own,litecariesnet,0.894,0.891,-0.003,-0.006,0.001

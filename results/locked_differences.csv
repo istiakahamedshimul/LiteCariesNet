@@ -1,0 +1,22 @@
+group,measure,model,difference,low,high
+all people,map50,yolo11n,0.001415,-0.010541,0.014122
+all people,map50,yolov8n,0.003983,-0.007294,0.01585
+all people,map50,yolo26n,-0.000511,-0.013237,0.012852
+all people,map50,yolo12n,0.006443,-0.004534,0.017127
+all people,map50,ssdlite,0.156846,0.129346,0.18641
+all people,map50,yolov8s,0.004779,-0.004974,0.015457
+all people,map50,rtdetr-l,0.036126,0.014212,0.057856
+all people,auc,yolo11n,-0.003884,-0.019781,0.010692
+all people,auc,yolov8n,-0.004168,-0.013159,0.003729
+all people,auc,yolo26n,0.008241,-0.008975,0.030367
+all people,auc,yolo12n,-0.004547,-0.015152,0.005123
+all people,auc,ssdlite,0.041679,0.004864,0.085684
+all people,auc,yolov8s,0.000663,-0.013421,0.015158
+all people,auc,rtdetr-l,0.028607,-0.01581,0.086842
+all people,specificity,yolo11n,-0.014493,-0.105283,0.079365
+all people,specificity,yolov8n,0.057971,0.0,0.133333
+all people,specificity,yolo26n,0.0,-0.064167,0.078431
+all people,specificity,yolo12n,0.028986,-0.021523,0.087749
+all people,specificity,ssdlite,0.028986,-0.117706,0.188503
+all people,specificity,yolov8s,0.0,-0.041667,0.043022
+all people,specificity,rtdetr-l,-0.057971,-0.157916,0.0
